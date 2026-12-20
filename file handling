@@ -1,0 +1,76 @@
+#create the new file
+#a=open("C:\\Users\\Live wire\\Desktop\\varnika.java",'x')
+#print("file created")
+
+#create a new file in user define
+'''name=str(input("enter the name"))
+extension=str(input("enter the extension(.txt)"))
+f=open("C:\\Users\\Live wire\\Desktop\\"+name+extension,'x')
+print("file create d")'''
+#write the file
+'''f=open("C:\\Users\\Live wire\\Desktop\\sandhiya.txt",'w')
+f.write(""" i am varnika
+         *** FROM sona ****
+            PHONE NUMBER:235265438458 """)
+f.flush()
+f.close()
+print("data stored")'''
+#appended a file
+'''f=open("C:\\Users\\Live wire\\Desktop\\sandhiya.txt",'a')
+f.write("""\n i am sandhiya
+         *** FROM adople ****
+            PHONE NUMBER:2352 """)
+f.flush()
+f.close()
+print("data stored")'''
+#read thefile
+'''f=open("C:\\Users\\Live wire\\Desktop\\sandhiya.txt",'r')
+print(f.read(20))
+print(f.readline())
+print(f.readline())
+print(f.readlines())
+f.close()
+print("data shown")'''
+
+#delete the file
+import os
+os.remove("C:\\Users\\Live wire\\Desktop\\sandhiya.txt")
+
+
+-------------------------------------------------------------------------------------
+file handling question
+
+
+'''a=open("C:\\Users\\Live wire\\Desktop\\sandhiya.txt",'r')
+s=a.readlines()#list
+print(s)
+
+a=1
+for i in s:
+    r=''
+    c=''
+    if a%2==0:
+        #print("even",i)
+        v=['a','e','i','o','u']
+        for j in i: #t w o
+            if j in v:
+                r=r+j
+                #print(r)
+            else:
+                c=c+j
+                #print(c)
+        print(r+c)
+    else:
+        print(i[::-1])
+    a=a+1
+'''
+'''#print(a.read())
+n=3
+#for i in range(1,n+1):
+#    print(a.readline())
+s=a.readlines()
+print(s.reverse())
+print(s)
+for i in range(0,n):
+    print(s[i])
+'''
